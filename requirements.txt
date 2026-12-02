@@ -1,0 +1,4 @@
+customtkinter
+qrcode
+Pillow
+CairoSVG

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=QR Studio
+Comment=Create and customize QR codes
+Path=/home/marvinz/workspace/python/qr-studio
+Exec=/home/marvinz/workspace/python/qr-studio/.venv/bin/python /home/marvinz/workspace/python/qr-studio/main.py
+Icon=/home/marvinz/workspace/python/qr-studio/assets/icons/ico.png
+Terminal=false
+Categories=Graphics;Utility;
+StartupNotify=true
